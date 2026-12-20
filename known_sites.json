@@ -30,9 +30,9 @@
     "operator_markers": []
   },
   "https://hdhhsdjdsjhdsj.blogspot.com/": {
-    "status": "302",
+    "status": "429",
     "grade": "n/a",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "operator_markers": []
   },
   "https://itidyouthere.blogspot.com/?m=1": {
@@ -44,7 +44,7 @@
   "https://www.metaink.xyz/ABSA-Youth-Fund": {
     "status": "302",
     "grade": "n/a",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-20",
     "operator_markers": []
   }
 }
